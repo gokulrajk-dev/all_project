@@ -1,0 +1,2 @@
+P:/android_project/Build-an-Animated-App-with-Rive-and-Flutter-main/android/app/.cxx/RelWithDebInfo/5y6ns3z1/armeabi-v7a/CMakeFiles/edit_cache.dir
+P:/android_project/Build-an-Animated-App-with-Rive-and-Flutter-main/android/app/.cxx/RelWithDebInfo/5y6ns3z1/armeabi-v7a/CMakeFiles/rebuild_cache.dir
